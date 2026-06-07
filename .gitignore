@@ -1,0 +1,27 @@
+# OpenClaw internal
+.openclaw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# Temp debug files
+_check*.cjs
+_check*.js
+_check*.py
+_debug_*.py
+_sector*.py
+
+# IDE
+.vscode/
+.idea/
